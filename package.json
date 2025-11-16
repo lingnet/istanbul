@@ -53,7 +53,7 @@
     "dependencies": {
         "esprima": "1.2.x",
         "escodegen": "1.3.x",
-        "handlebars": "1.3.x",
+        "handlebars": "4.7.x",
         "mkdirp": "0.5.x",
         "nopt": "3.x",
         "fileset": "0.1.x",
@@ -62,7 +62,7 @@
         "abbrev": "1.0.x",
         "wordwrap": "0.0.x",
         "resolve": "0.7.x",
-        "js-yaml": "3.x",
+        "js-yaml": "4.x",
         "once": "1.x"
     },
     "devDependencies": {
